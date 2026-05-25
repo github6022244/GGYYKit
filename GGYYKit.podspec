@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'GGYYKit'
-  s.version          = '0.1.1'
+  s.version          = '1.0.0'
   s.summary          = '修复YYKit兼容等问题'
 
   s.description      = <<-DESC
