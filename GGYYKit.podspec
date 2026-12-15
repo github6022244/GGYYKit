@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'GGYYKit'
-  s.version          = '1.0.0'
+  s.version          = '1.0.1'
   s.summary          = '修复YYKit兼容等问题'
 
   s.description      = <<-DESC
@@ -12,7 +12,7 @@ Pod::Spec.new do |s|
   s.author           = { 'Developer' => '1563084860@gg.com' }
   s.source           = { :git => 'https://github.com/github6022244/GGYYKit.git', :tag => s.version.to_s }
 
-  s.ios.deployment_target = '13.0'
+  s.ios.deployment_target = '15.0'
 
   # 将主 spec 拆分为 Core subspec
   s.subspec 'Core' do |core|

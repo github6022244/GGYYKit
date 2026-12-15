@@ -1,7 +1,12 @@
 [
     {
-    "title": "Fix-001: YYAsyncLayer iOS 17崩溃",
+    "title": "Fix-0.0.1: YYAsyncLayer iOS 17崩溃",
     "description": "测试 UIGraphicsImageRenderer 替换修复",
     "vcClass": "GGAsyncLayerTestViewController"
+  },
+    {
+    "title": "Fix-1.0.0: YYTextLayout iOS 26崩溃",
+    "description": "",
+    "vcClass": ""
   },
 ]

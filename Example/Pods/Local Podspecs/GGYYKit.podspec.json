@@ -1,6 +1,6 @@
 {
   "name": "GGYYKit",
-  "version": "0.1.1",
+  "version": "1.0.1",
   "summary": "修复YYKit兼容等问题",
   "description": "YYKit已经很久不维护，自己封装个Pod，修复YYKit兼容等问题",
   "homepage": "https://github.com/github6022244/GGYYKit.git",
@@ -13,10 +13,10 @@
   },
   "source": {
     "git": "https://github.com/github6022244/GGYYKit.git",
-    "tag": "0.1.1"
+    "tag": "1.0.1"
   },
   "platforms": {
-    "ios": "13.0"
+    "ios": "15.0"
   },
   "default_subspecs": [
     "Core",
